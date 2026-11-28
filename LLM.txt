@@ -13,7 +13,7 @@ Contact: support@easypeeze.com
 - Product: Kharch Log (Android)
 - Publisher: Eazy Peeze Apps (easypeeze.com)
 - Price: INR 149 one-time lifetime
-- Data: Google Sheets + Drive file scope; SMS on-device draft -> your sheet
+- Data: Your own Google Sheet in your Drive (Kharch Log only accesses the sheet it creates); SMS read on-device
 - Support: support@easypeeze.com
 - Sister product: Pdf Buddy (Windows PDF editor) at https://easypeeze.com/
 
@@ -25,7 +25,7 @@ Contact: support@easypeeze.com
 - [FAQ](https://kharchlog.com/faq/): Common questions about permissions, Google Sign-In, Sheets, and lifetime access.
 - [All features](https://kharchlog.com/features/): SMS auto-capture, voice entry, Sheets sync, reports, and share invoice.
 - [Glossary index](https://kharchlog.com/glossary/): Definitions for expense tracking, UPI, SMS capture, and Kharch Log terms.
-- [Install guides](https://kharchlog.com/install/): How to install Kharch Log APK - unknown apps, Play Protect, small-company reassurance.
+- [Install guides](https://kharchlog.com/install/): How to install Kharch Log from Google Play and connect your Google Sheet.
 - [Pricing](https://kharchlog.com/pricing/): INR 149 one-time lifetime unlock for Kharch Log on Android.
 
 ## Features
@@ -164,7 +164,6 @@ Contact: support@easypeeze.com
 - [Google Play install, SMS permission and data safety](https://kharchlog.com/faq/google-play-install-permissions-safety/): Where to download Kharch Log safely, why it asks for SMS and Google Drive scopes, and how to stay safe.
 - [iPhone access, switching phones, backup and deleting data](https://kharchlog.com/faq/iphone-two-phones-backup-restore/): Using Kharch Log across a new Android phone, viewing your sheet on iPhone, and deleting your account cleanly.
 - [Diwali kharch, wedding shagun, travel and household budgets](https://kharchlog.com/faq/festive-diwali-wedding-travel-kharch/): Real-world Indian scenarios: Diwali shopping spikes, cash shagun envelopes, family trips, and post-festival resets.
-
 ## Optional
 
 - [Contact](https://kharchlog.com/contact/): Support email and contact for Kharch Log / Eazy Peeze Apps.

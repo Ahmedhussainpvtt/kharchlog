@@ -502,7 +502,7 @@ A: No. Our server only handles sign-in verification and license status (free or 
 Q: Why is saving to my own Google Sheet safer than typical budget apps?
 A: Most free budget apps store your full financial life on their servers to sell loan offers, credit cards, or analytics. With Kharch Log, your ledger stays inside your own Google account under Google Drive file-level permission, so you can export, edit, or delete it whenever you want.
 Q: Does Kharch Log read my other files in Google Drive?
-A: No. Kharch Log requests the narrow Google Drive file scope, meaning it can only access the specific Kharch Log spreadsheet it creates for you and cannot view, list, or touch any of your other Drive files or photos.
+A: No. Kharch Log can only access the specific Kharch Log spreadsheet it creates for you in your Google Drive and cannot view, list, or touch any of your other Drive files or photos.
 Q: Does Kharch Log show ads or sell my spending data to loan apps?
 A: Never. Kharch Log is funded directly by the INR 149 one-time lifetime unlock. There are no ads, no credit card spam, and no third-party data brokers.
 Q: Can I log expenses when my phone is offline?
@@ -745,7 +745,7 @@ URL: https://kharchlog.com/faq/google-play-install-permissions-safety/
 Q: Where should I download Kharch Log on Android?
 A: Install Kharch Log from Google Play (com.kharchlog.app) or follow the official download link on kharchlog.com. Never install modified APKs from third-party Telegram channels or unofficial APK mirror sites.
 Q: What Android permissions does Kharch Log request and why?
-A: Kharch Log only asks for what it needs: SMS permission (to detect Indian bank and UPI alerts on-device), Google Sign-In with Drive file scope (to write strictly to your own Kharch Log spreadsheet), and optional Microphone permission if you use voice entry.
+A: Kharch Log only asks for what it needs: SMS permission (to detect Indian bank and UPI alerts on-device), Google Sign-In (to write strictly to your own Kharch Log spreadsheet), and optional Microphone permission if you use voice entry.
 Q: Can I use Kharch Log if I deny microphone permission?
 A: Yes. Microphone permission is completely optional and only requested when you tap Voice Entry.
 Q: Does Kharch Log work on Android 12, 13, 14, and 15?
