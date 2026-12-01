@@ -1,6 +1,216 @@
 {
-  "updated": "2026-11-17",
+  "updated": "2026-12-01",
   "posts": [
+    {
+      "slug": "december-day-one-salary-week-party-caps",
+      "title": "December day one: set salary-week and party caps before the calendar fills",
+      "description": "1 December is for caps, not for optimism. Put salary-week limits, party budgets and EMI reminders into Kharch Log before invites take over.",
+      "date": "2026-12-01",
+      "url": "/blog/december-day-one-salary-week-party-caps/",
+      "image": "/images/blog/december-day-one-salary-week-party-caps.jpg",
+      "tags": [
+        "Expense tracker",
+        "India",
+        "December",
+        "Budget",
+        "Google Sheets"
+      ]
+    },
+    {
+      "slug": "november-close-export-or-live-sheet",
+      "title": "November close: keep a live Sheet, export only what your CA needs",
+      "description": "On month close, finish totals in Kharch Log. Export a slice for tax or office if needed, but keep the live Google Sheet as the daily system.",
+      "date": "2026-11-30",
+      "url": "/blog/november-close-export-or-live-sheet/",
+      "image": "/images/blog/november-close-export-or-live-sheet.jpg",
+      "tags": [
+        "Expense tracker",
+        "India",
+        "Month end",
+        "Google Sheets",
+        "Export"
+      ]
+    },
+    {
+      "slug": "november-final-sunday-sheet-audit",
+      "title": "Final Sunday of November: a Sheet audit before the month closes",
+      "description": "Use the last Sunday to clean categories, catch missing cash and preview December caps in Kharch Log while there is still calm.",
+      "date": "2026-11-29",
+      "url": "/blog/november-final-sunday-sheet-audit/",
+      "image": "/images/blog/november-final-sunday-sheet-audit.jpg",
+      "tags": [
+        "Expense tracker",
+        "India",
+        "Month end",
+        "Audit",
+        "Google Sheets"
+      ]
+    },
+    {
+      "slug": "weekend-cash-market-vs-upi-habit",
+      "title": "Weekend markets: cash habit vs UPI habit in your Expense tracker",
+      "description": "Saturday bazaars still run on cash while UPI eats the rest of the week. Teach Kharch Log both so weekends stop vanishing from the Sheet.",
+      "date": "2026-11-28",
+      "url": "/blog/weekend-cash-market-vs-upi-habit/",
+      "image": "/images/blog/weekend-cash-market-vs-upi-habit.jpg",
+      "tags": [
+        "Expense tracker",
+        "India",
+        "Cash",
+        "UPI",
+        "Markets"
+      ]
+    },
+    {
+      "slug": "festive-card-bill-due-after-diwali",
+      "title": "Festive card bill due: pay with a plan, not with another swipe",
+      "description": "Diwali and sale swipes turn into November-December card bills. Use Kharch Log to separate card payments from new spends and kill minimum-due drift.",
+      "date": "2026-11-27",
+      "url": "/blog/festive-card-bill-due-after-diwali/",
+      "image": "/images/blog/festive-card-bill-due-after-diwali.jpg",
+      "tags": [
+        "Expense tracker",
+        "India",
+        "Credit card",
+        "EMI",
+        "Google Sheets"
+      ]
+    },
+    {
+      "slug": "winter-vacation-booking-deposits-tracker",
+      "title": "Winter vacation deposits: track booking money before the trip feels free",
+      "description": "Train, flight and hotel deposits for December-January trips leave now. Log them in Kharch Log with trip names so the holiday budget stays real.",
+      "date": "2026-11-26",
+      "url": "/blog/winter-vacation-booking-deposits-tracker/",
+      "image": "/images/blog/winter-vacation-booking-deposits-tracker.jpg",
+      "tags": [
+        "Expense tracker",
+        "India",
+        "Travel",
+        "Vacation",
+        "UPI"
+      ]
+    },
+    {
+      "slug": "late-november-mid-month-money-check",
+      "title": "Late November money check: salary half gone, December still loading",
+      "description": "Around 25 November, run a mid-stretch review in Kharch Log: remaining days, card dues and early December commitments before the month flips.",
+      "date": "2026-11-25",
+      "url": "/blog/late-november-mid-month-money-check/",
+      "image": "/images/blog/late-november-mid-month-money-check.jpg",
+      "tags": [
+        "Expense tracker",
+        "India",
+        "Budget check",
+        "UPI",
+        "Google Sheets"
+      ]
+    },
+    {
+      "slug": "guru-nanak-jayanti-day-spend-check",
+      "title": "Guru Nanak Jayanti day: check travel and contribution rows before night",
+      "description": "On 24 November 2026, finish the day with Kharch Log open: tickets, langar UPI and cash notes matched so the holiday does not dissolve into Misc.",
+      "date": "2026-11-24",
+      "url": "/blog/guru-nanak-jayanti-day-spend-check/",
+      "image": "/images/blog/guru-nanak-jayanti-day-spend-check.jpg",
+      "tags": [
+        "Expense tracker",
+        "India",
+        "Guru Nanak Jayanti",
+        "Charity",
+        "UPI"
+      ]
+    },
+    {
+      "slug": "health-insurance-premium-renewal-in-sheet",
+      "title": "Health insurance renewal: log the premium as protection, not random Misc",
+      "description": "Year-end health policy renewals are large debits. Put them under Insurance in Kharch Log with policy notes so December lifestyle spend stays readable.",
+      "date": "2026-11-23",
+      "url": "/blog/health-insurance-premium-renewal-in-sheet/",
+      "image": "/images/blog/health-insurance-premium-renewal-in-sheet.jpg",
+      "tags": [
+        "Expense tracker",
+        "India",
+        "Insurance",
+        "Health",
+        "Google Sheets"
+      ]
+    },
+    {
+      "slug": "society-maintenance-december-rent-spike",
+      "title": "Society maintenance and December rent: catch the housing spike in the Sheet",
+      "description": "Year-end society bills, parking and maintenance hike notices hit with rent. Tag housing clearly in Kharch Log so lifestyle totals stay clean.",
+      "date": "2026-11-22",
+      "url": "/blog/society-maintenance-december-rent-spike/",
+      "image": "/images/blog/society-maintenance-december-rent-spike.jpg",
+      "tags": [
+        "Expense tracker",
+        "India",
+        "Rent",
+        "Housing",
+        "Google Sheets"
+      ]
+    },
+    {
+      "slug": "year-end-bonus-expense-tracker-plan",
+      "title": "Year-end bonus: plan the credit in your Expense tracker before it hits UPI",
+      "description": "November and December bonuses feel like spare cash. Split tax, goals and fun in Kharch Log so the credit does not vanish into shopping SMS.",
+      "date": "2026-11-21",
+      "url": "/blog/year-end-bonus-expense-tracker-plan/",
+      "image": "/images/blog/year-end-bonus-expense-tracker-plan.jpg",
+      "tags": [
+        "Expense tracker",
+        "India",
+        "Bonus",
+        "Salary",
+        "Google Sheets"
+      ]
+    },
+    {
+      "slug": "post-sale-weekend-sheet-review-returns",
+      "title": "After the sale weekend: review carts, returns and EMI notes in one Sheet pass",
+      "description": "Once the big sale weekend ends, open Kharch Log, match refunds, flag EMI, and decide what still gets kept before December salary week.",
+      "date": "2026-11-20",
+      "url": "/blog/post-sale-weekend-sheet-review-returns/",
+      "image": "/images/blog/post-sale-weekend-sheet-review-returns.jpg",
+      "tags": [
+        "Expense tracker",
+        "India",
+        "Returns",
+        "EMI",
+        "Google Sheets"
+      ]
+    },
+    {
+      "slug": "black-friday-india-sale-spend-tracker",
+      "title": "Black Friday India sales: track every cart before the discount story wins",
+      "description": "BigBillion, Amazon and brand sites stack discounts in late November. Log each debit in Kharch Log so sale math does not replace real cash flow.",
+      "date": "2026-11-19",
+      "url": "/blog/black-friday-india-sale-spend-tracker/",
+      "image": "/images/blog/black-friday-india-sale-spend-tracker.jpg",
+      "tags": [
+        "Expense tracker",
+        "India",
+        "Online shopping",
+        "Black Friday",
+        "UPI"
+      ]
+    },
+    {
+      "slug": "december-wedding-guest-gift-budget-sheet",
+      "title": "December wedding season: set a guest gift budget before the invites pile up",
+      "description": "Late November is when December wedding invites start stacking. Cap gifts, travel and outfits in Kharch Log so one weekend does not erase the salary.",
+      "date": "2026-11-18",
+      "url": "/blog/december-wedding-guest-gift-budget-sheet/",
+      "image": "/images/blog/december-wedding-guest-gift-budget-sheet.jpg",
+      "tags": [
+        "Expense tracker",
+        "India",
+        "Wedding",
+        "Budget",
+        "Google Sheets"
+      ]
+    },
     {
       "slug": "first-december-sheet-reset-after-festivals",
       "title": "First December Sheet reset after the festivals",
