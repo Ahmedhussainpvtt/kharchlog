@@ -13,7 +13,7 @@ module.exports = {
     defaultTitle: 'Kharch Log - Best Free Expense Tracker for Android India',
     titleTemplate: '%s | Kharch Log',
     defaultDescription:
-      'Daily expense tracker for India: UPI & bank SMS auto-capture, Google Sheets sync, no bank login. Lifetime ₹149.',
+      'Daily expense tracker for India: UPI & bank SMS auto-capture, Google Sheets sync, no bank login. Try ₹9, then ₹149/year.',
     defaultOgImage: 'https://kharchlog.com/og-image.jpg',
     favicon: 'https://kharchlog.com/favicon.png',
     twitterCard: 'summary_large_image',
@@ -152,7 +152,7 @@ module.exports = {
     '/': {
       title: 'Kharch Log - Best Free Expense Tracker for Android India',
       description:
-        'Best free-to-try expense tracker for Android in India. UPI & bank SMS auto-capture, no bank login, daily kharch in your Google Sheet. Lifetime ₹149 - not Form 16 / tax software.',
+        'Best free-to-try expense tracker for Android in India. UPI & bank SMS auto-capture, no bank login, daily kharch in your Google Sheet. Try ₹9, then ₹149/year - not Form 16 / tax software.',
       changefreq: 'weekly',
       priority: 1.0,
       schemaType: 'WebSite',
@@ -178,7 +178,7 @@ module.exports = {
     },
     '/features/google-sheets-sync/': {
       title: 'Google Sheets Expense Tracker Sync | Kharch Log',
-      description: 'Every Kharch Log entry becomes a row in your own Google Sheet, with a tab for every month. No bank login, lifetime ₹149.',
+      description: 'Every Kharch Log entry becomes a row in your own Google Sheet, with a tab for every month. No bank login. Try ₹9, then ₹149/year.',
       priority: 0.8,
     },
     '/features/manual-voice-entry/': {
@@ -204,9 +204,10 @@ module.exports = {
       priority: 0.8,
     },
     '/pricing/': {
-      title: 'Pricing - ₹149 lifetime',
-      description: 'Kharch Log lifetime unlock ₹149. No subscription. Prices in INR for India.',
+      title: 'Pricing - ₹9 trial, ₹149/year',
+      description: 'Kharch Log: try 7 days for ₹9, then ₹149/year - less than one lunch. Cancel anytime. Prices in INR for India.',
       priority: 0.8,
+      dateModified: '2026-12-02',
     },
     '/blog/': {
       title: 'Blog - expense tracking tips for India',
