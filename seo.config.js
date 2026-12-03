@@ -211,7 +211,7 @@ module.exports = {
     },
     '/blog/': {
       title: 'Blog - expense tracking tips for India',
-      description: 'Guides on UPI tracking, SMS expense capture, weekly reviews, and lifetime vs subscription apps.',
+      description: 'Guides on UPI tracking, SMS expense capture, weekly reviews, and yearly expense tracker plans.',
       priority: 0.9,
       changefreq: 'weekly',
     },
