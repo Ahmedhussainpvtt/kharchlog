@@ -2676,6 +2676,27 @@ line-height: 1.2;
 }
 .pricing-tease .hero__actions {
 justify-content: center;
+flex-direction: column;
+align-items: stretch;
+flex-wrap: nowrap;
+width: 100%;
+max-width: 360px;
+margin-left: auto;
+margin-right: auto;
+}
+.pricing-tease .hero__actions > .btn:not(.btn--play) {
+width: 100%;
+max-width: 100%;
+box-sizing: border-box;
+min-height: 48px;
+flex: 0 0 auto;
+}
+.pricing-tease .hero__actions > .btn:not(.btn--ghost):not(.btn--play) {
+border: 2px solid transparent;
+}
+.pricing-tease .hero__actions > .btn--play {
+align-self: center;
+width: auto;
 }
 .product-card__body {
 display: flex;
@@ -2953,7 +2974,7 @@ min-height: 42px;
       "name": "What is the refund policy for Kharch Log?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The INR 9 trial fee is never refunded. See kharchlog.com/refund/ and easypeeze.com/refund/. If you were accidentally charged twice or hit a bug we cannot fix, email support@easypeeze.com with your receipt."
+        "text": "The INR 9 trial fee is never refunded. If you cancel a paid yearly plan, you keep access until that year ends and further renewals stop; there is no prorated refund for unused days unless law requires it. See kharchlog.com/refund/ and easypeeze.com/refund/. If you were accidentally charged twice or hit a bug we cannot fix, email support@easypeeze.com with your receipt."
       }
     },
     {
@@ -3114,7 +3135,7 @@ min-height: 42px;
         </details>
         <details>
           <summary>What is the refund policy for Kharch Log?</summary>
-          <p>The INR 9 trial fee is never refunded. See kharchlog.com/refund/ and easypeeze.com/refund/. If you were accidentally charged twice or hit a bug we cannot fix, email support@easypeeze.com with your receipt.</p>
+          <p>The INR 9 trial fee is never refunded. If you cancel a paid yearly plan, you keep access until that year ends and further renewals stop; there is no prorated refund for unused days unless law requires it. See kharchlog.com/refund/ and easypeeze.com/refund/. If you were accidentally charged twice or hit a bug we cannot fix, email support@easypeeze.com with your receipt.</p>
         </details>
         <details>
           <summary>Are future updates included in the yearly plan?</summary>

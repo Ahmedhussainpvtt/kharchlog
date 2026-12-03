@@ -2687,6 +2687,27 @@ line-height: 1.2;
 }
 .pricing-tease .hero__actions {
 justify-content: center;
+flex-direction: column;
+align-items: stretch;
+flex-wrap: nowrap;
+width: 100%;
+max-width: 360px;
+margin-left: auto;
+margin-right: auto;
+}
+.pricing-tease .hero__actions > .btn:not(.btn--play) {
+width: 100%;
+max-width: 100%;
+box-sizing: border-box;
+min-height: 48px;
+flex: 0 0 auto;
+}
+.pricing-tease .hero__actions > .btn:not(.btn--ghost):not(.btn--play) {
+border: 2px solid transparent;
+}
+.pricing-tease .hero__actions > .btn--play {
+align-self: center;
+width: auto;
 }
 .product-card__body {
 display: flex;
@@ -3657,7 +3678,7 @@ min-height: 42px;
         <a class="btn" href="https://easypeeze.com/pay/?product=kharchlog&amp;plan=yearly&amp;currency=INR" target="_blank" rel="noopener">Buy yearly - ₹149</a>
 <a class="btn btn--play" href="https://play.google.com/store/apps/details?id=com.kharchlog.app" aria-label="Get it on Google Play"><span class="btn--play__text"><span class="btn--play__kicker">GET IT ON</span><span class="btn--play__brand">Google Play</span></span></a>
       </p>
-      <p class="pricing-tease__note"><a href="/pricing/">Pricing</a> also has an optional ₹9 trial (7 days).</p>
+      <p class="pricing-tease__note">Not sure yet? You can try Kharch Log for ₹9 for 7 days if you want a short look first.</p>
     </section>
 
     <section class="section" id="private-expense-tracker" aria-labelledby="private-title" style="width:min(var(--max), calc(100% - 40px));margin:0 auto;">
