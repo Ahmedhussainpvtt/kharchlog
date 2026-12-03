@@ -1,6 +1,38 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "posts": [
+    {
+      "slug": "year-end-emi-subscription-audit-expense-tracker",
+      "title": "Year-end EMI and subscription audit: clean your Expense tracker before 2027",
+      "description": "December is when EMIs, OTTs, SIPs and forgotten trials stack quietly. Audit every recurring debit in Kharch Log's Google Sheet before the new year locks them in.",
+      "date": "2026-12-03",
+      "url": "/blog/year-end-emi-subscription-audit-expense-tracker/",
+      "image": "/images/blog/year-end-emi-subscription-audit-expense-tracker.jpg",
+      "tags": [
+        "EMI",
+        "subscriptions",
+        "Expense tracker",
+        "India",
+        "Google Sheets",
+        "year end"
+      ]
+    },
+    {
+      "slug": "upi-november-2026-daily-record-expense-tracker",
+      "title": "UPI November 2026: daily record hits 824 million - why your Sheet still matters",
+      "description": "NPCI data shows 24.72 billion UPI payments in November 2026 and a record daily average. Here is how an Expense tracker turns that volume into a clear Google Sheet after the festive peak.",
+      "date": "2026-12-02",
+      "url": "/blog/upi-november-2026-daily-record-expense-tracker/",
+      "image": "/images/blog/upi-november-2026-daily-record-expense-tracker.jpg",
+      "tags": [
+        "UPI",
+        "Expense tracker",
+        "India",
+        "NPCI",
+        "Google Sheets",
+        "November 2026"
+      ]
+    },
     {
       "slug": "december-day-one-salary-week-party-caps",
       "title": "December day one: set salary-week and party caps before the calendar fills",

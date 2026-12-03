@@ -2,7 +2,7 @@
 
 > Kharch Log is an Android expense tracker by Eazy Peeze Apps. It captures bank/UPI SMS, lets you confirm drafts, and stores expenses in your own Google Sheet. Lifetime unlock INR 149. Your data stays in your Google account - not on our servers as the source of truth.
 
-Last updated: 2026-12-02
+Last updated: 2026-12-03
 Canonical site: https://kharchlog.com/
 Sitemap: https://kharchlog.com/sitemap.xml
 Full corpus: https://kharchlog.com/llms-full.txt
@@ -107,6 +107,7 @@ Contact: support@easypeeze.com
 - [Train Flight And Hotel Upi Trip Cost](https://kharchlog.com/blog/train-flight-and-hotel-upi-trip-cost/): Blog: Train Flight And Hotel Upi Trip Cost.
 - [Two Phone Personal Office Expense Tracker](https://kharchlog.com/blog/two-phone-personal-office-expense-tracker/): Blog: Two Phone Personal Office Expense Tracker.
 - [Upi Expense Tracker Stop Losing Small Payments](https://kharchlog.com/blog/upi-expense-tracker-stop-losing-small-payments/): Blog: Upi Expense Tracker Stop Losing Small Payments.
+- [Upi November 2026 Daily Record Expense Tracker](https://kharchlog.com/blog/upi-november-2026-daily-record-expense-tracker/): Blog: Upi November 2026 Daily Record Expense Tracker.
 - [Wedding Season Shagun Gifts And Travel](https://kharchlog.com/blog/wedding-season-shagun-gifts-and-travel/): Blog: Wedding Season Shagun Gifts And Travel.
 - [Weekend Cash Market Vs Upi Habit](https://kharchlog.com/blog/weekend-cash-market-vs-upi-habit/): Blog: Weekend Cash Market Vs Upi Habit.
 - [Weekend Food Delivery Leak](https://kharchlog.com/blog/weekend-food-delivery-leak/): Blog: Weekend Food Delivery Leak.
@@ -114,6 +115,7 @@ Contact: support@easypeeze.com
 - [Winter Clothes Heater Purchase Track](https://kharchlog.com/blog/winter-clothes-heater-purchase-track/): Blog: Winter Clothes Heater Purchase Track.
 - [Winter Vacation Booking Deposits Tracker](https://kharchlog.com/blog/winter-vacation-booking-deposits-tracker/): Blog: Winter Vacation Booking Deposits Tracker.
 - [Year End Bonus Expense Tracker Plan](https://kharchlog.com/blog/year-end-bonus-expense-tracker-plan/): Blog: Year End Bonus Expense Tracker Plan.
+- [Year End Emi Subscription Audit Expense Tracker](https://kharchlog.com/blog/year-end-emi-subscription-audit-expense-tracker/): Blog: Year End Emi Subscription Audit Expense Tracker.
 
 ## Glossary
 
@@ -179,6 +181,7 @@ Contact: support@easypeeze.com
 - [Faq/Review Inbox Duplicates Refunds](https://kharchlog.com/faq/review-inbox-duplicates-refunds/): Review Inbox Duplicates Refunds.
 - [Faq/Share Invoice Pdf Summary](https://kharchlog.com/faq/share-invoice-pdf-summary/): Share Invoice Pdf Summary.
 - [Faq/Upi Sms Auto Capture Gpay Phonepe Paytm](https://kharchlog.com/faq/upi-sms-auto-capture-gpay-phonepe-paytm/): Upi Sms Auto Capture Gpay Phonepe Paytm.
+- [Faq/Year End Emi Subscription Audit](https://kharchlog.com/faq/year-end-emi-subscription-audit/): Year End Emi Subscription Audit.
 - [Refund](https://kharchlog.com/refund/): Refund.
 - [robots.txt](https://kharchlog.com/robots.txt): Crawl rules and sitemap pointer.
 - [llms-full.txt](https://kharchlog.com/llms-full.txt): Compact product corpus for AI agents.

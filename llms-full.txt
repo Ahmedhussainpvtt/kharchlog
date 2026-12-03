@@ -1,6 +1,6 @@
 # Kharch Log - llms-full.txt
 
-Generated: 2026-12-02
+Generated: 2026-12-03
 Source: https://kharchlog.com/
 Index: https://kharchlog.com/llms.txt
 
@@ -349,6 +349,10 @@ Blog: Two Phone Personal Office Expense Tracker.
 URL: https://kharchlog.com/blog/upi-expense-tracker-stop-losing-small-payments/
 Blog: Upi Expense Tracker Stop Losing Small Payments.
 
+### Upi November 2026 Daily Record Expense Tracker
+URL: https://kharchlog.com/blog/upi-november-2026-daily-record-expense-tracker/
+Blog: Upi November 2026 Daily Record Expense Tracker.
+
 ### Wedding Season Shagun Gifts And Travel
 URL: https://kharchlog.com/blog/wedding-season-shagun-gifts-and-travel/
 Blog: Wedding Season Shagun Gifts And Travel.
@@ -376,6 +380,10 @@ Blog: Winter Vacation Booking Deposits Tracker.
 ### Year End Bonus Expense Tracker Plan
 URL: https://kharchlog.com/blog/year-end-bonus-expense-tracker-plan/
 Blog: Year End Bonus Expense Tracker Plan.
+
+### Year End Emi Subscription Audit Expense Tracker
+URL: https://kharchlog.com/blog/year-end-emi-subscription-audit-expense-tracker/
+Blog: Year End Emi Subscription Audit Expense Tracker.
 
 ## Glossary
 
