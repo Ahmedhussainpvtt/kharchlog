@@ -1,16 +1,16 @@
 # Kharch Log - llms-full.txt
 
-Generated: 2026-12-03
+Generated: 2026-12-04
 Source: https://kharchlog.com/
 Index: https://kharchlog.com/llms.txt
 
-Kharch Log is an Android expense tracker by Eazy Peeze Apps. It captures bank/UPI SMS, lets you confirm drafts, and stores expenses in your own Google Sheet. Lifetime unlock INR 149. Your data stays in your Google account - not on our servers as the source of truth.
+Kharch Log is an Android expense tracker by Eazy Peeze Apps. It captures bank/UPI SMS, lets you confirm drafts, and stores expenses in your own Google Sheet. INR 149/year. Your data stays in your Google account - not on our servers as the source of truth.
 
 ## Facts
 
 - Product: Kharch Log (Android)
 - Publisher: Eazy Peeze Apps (easypeeze.com)
-- Price: INR 149 one-time lifetime
+- Price: INR 149/year
 - Data: Google Sheets + Drive file scope; SMS on-device draft -> your sheet
 - Support: support@easypeeze.com
 - Sister product: Pdf Buddy (Windows PDF editor) at https://easypeeze.com/
@@ -19,7 +19,7 @@ Kharch Log is an Android expense tracker by Eazy Peeze Apps. It captures bank/UP
 
 ### Home
 URL: https://kharchlog.com/
-Android expense tracker that logs UPI/bank SMS into your Google Sheet. INR 149 lifetime.
+Android expense tracker that logs UPI/bank SMS into your Google Sheet. INR 149/year.
 
 ### About
 URL: https://kharchlog.com/about/
@@ -31,7 +31,7 @@ Guides on SMS expense tracking, UPI habits, and Sheets vs budget apps.
 
 ### FAQ
 URL: https://kharchlog.com/faq/
-Common questions about permissions, Google Sign-In, Sheets, and lifetime access.
+Common questions about permissions, Google Sign-In, Sheets, and yearly access.
 
 ### All features
 URL: https://kharchlog.com/features/
@@ -47,7 +47,7 @@ How to install Kharch Log APK - unknown apps, Play Protect, small-company reassu
 
 ### Pricing
 URL: https://kharchlog.com/pricing/
-INR 149 one-time lifetime unlock for Kharch Log on Android.
+INR 149/year for Kharch Log on Android. Optional INR 9 trial.
 
 ## Features
 

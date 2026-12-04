@@ -243,7 +243,7 @@ module.exports = {
     },
     '/contact/': {
       title: 'Contact Kharch Log',
-      description: 'Support for Kharch Log - email support@easypeeze.com.',
+      description: 'Support for Kharch Log - email support@easypeeze.com. Grievance: grievance@easypeeze.com.',
       priority: 0.5,
       changefreq: 'yearly',
     },

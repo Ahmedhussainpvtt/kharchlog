@@ -22,7 +22,7 @@
   {
     "slug": "free-expense-tracker",
     "term": "Free expense tracker",
-    "definition": "An expense tracker you can try without a monthly subscription. Kharch Log uses a one-time lifetime unlock instead of recurring SaaS fees.",
+    "definition": "An expense tracker you can try without a monthly SaaS fee. Kharch Log is ₹149/year after an optional ₹9 trial.",
     "related": [
       "expense-tracker",
       "budget-tracker"
@@ -250,7 +250,7 @@
   {
     "slug": "lifetime-access",
     "term": "Lifetime access",
-    "definition": "Pay once for ongoing use of the app without a monthly subscription. Kharch Log lifetime unlock is a one-time fee on the website.",
+    "definition": "Access for the paid year without a monthly bill. Kharch Log is ₹149/year. Cancel anytime.",
     "related": [
       "free-expense-tracker"
     ]
@@ -369,7 +369,7 @@
   {
     "slug": "no-subscription-expense-tracker",
     "term": "No subscription expense tracker",
-    "definition": "Expense tracking without a monthly SaaS fee. Kharch Log uses a one-time ₹149 lifetime unlock instead of recurring subscriptions.",
+    "definition": "Expense tracking without a monthly SaaS fee. Kharch Log is ₹149/year - less than one lunch - instead of a monthly SaaS bill.",
     "related": [
       "lifetime-access",
       "free-expense-tracker"
