@@ -1,8 +1,8 @@
 # Kharch Log
 
-> Kharch Log is an Android expense tracker by Eazy Peeze Apps. It captures bank/UPI SMS, lets you confirm drafts, and stores expenses in your own Google Sheet. Lifetime unlock INR 149. Your data stays in your Google account - not on our servers as the source of truth.
+> Kharch Log is an Android expense tracker by Eazy Peeze Apps. It captures bank/UPI SMS, lets you confirm drafts, and stores expenses in your own Google Sheet. INR 149/year. Your data stays in your Google account - not on our servers as the source of truth.
 
-Last updated: 2026-11-27
+Last updated: 2026-12-04
 Canonical site: https://kharchlog.com/
 Sitemap: https://kharchlog.com/sitemap.xml
 Full corpus: https://kharchlog.com/llms-full.txt
@@ -12,21 +12,21 @@ Contact: support@easypeeze.com
 
 - Product: Kharch Log (Android)
 - Publisher: Eazy Peeze Apps (easypeeze.com)
-- Price: INR 149 one-time lifetime
-- Data: Your own Google Sheet in your Drive (Kharch Log only accesses the sheet it creates); SMS read on-device
+- Price: INR 149/year
+- Data: Google Sheets + Drive file scope; SMS on-device draft -> your sheet
 - Support: support@easypeeze.com
 - Sister product: Pdf Buddy (Windows PDF editor) at https://easypeeze.com/
 
 ## Product
 
-- [Home](https://kharchlog.com/): Android expense tracker that logs UPI/bank SMS into your Google Sheet. INR 149 lifetime.
+- [Home](https://kharchlog.com/): Android expense tracker that logs UPI/bank SMS into your Google Sheet. INR 149/year.
 - [About](https://kharchlog.com/about/): About Kharch Log and Eazy Peeze Apps - privacy-first, your data stays yours.
 - [Blog index](https://kharchlog.com/blog/): Guides on SMS expense tracking, UPI habits, and Sheets vs budget apps.
-- [FAQ](https://kharchlog.com/faq/): Common questions about permissions, Google Sign-In, Sheets, and lifetime access.
+- [FAQ](https://kharchlog.com/faq/): Common questions about permissions, Google Sign-In, Sheets, and yearly access.
 - [All features](https://kharchlog.com/features/): SMS auto-capture, voice entry, Sheets sync, reports, and share invoice.
 - [Glossary index](https://kharchlog.com/glossary/): Definitions for expense tracking, UPI, SMS capture, and Kharch Log terms.
-- [Install guides](https://kharchlog.com/install/): How to install Kharch Log from Google Play and connect your Google Sheet.
-- [Pricing](https://kharchlog.com/pricing/): INR 149 one-time lifetime unlock for Kharch Log on Android.
+- [Install guides](https://kharchlog.com/install/): How to install Kharch Log APK - unknown apps, Play Protect, small-company reassurance.
+- [Pricing](https://kharchlog.com/pricing/): INR 149/year for Kharch Log on Android. Optional INR 9 trial.
 
 ## Features
 
@@ -46,11 +46,14 @@ Contact: support@easypeeze.com
 - [Atm Withdrawal And The Cash That Vanishes](https://kharchlog.com/blog/atm-withdrawal-and-the-cash-that-vanishes/): Blog: Atm Withdrawal And The Cash That Vanishes.
 - [Bali Pratipada Family Lunch Spends](https://kharchlog.com/blog/bali-pratipada-family-lunch-spends/): Blog: Bali Pratipada Family Lunch Spends.
 - [Best Free Expense Tracker App Android](https://kharchlog.com/blog/best-free-expense-tracker-app-android/): Blog: Best Free Expense Tracker App Android.
+- [Black Friday India Sale Spend Tracker](https://kharchlog.com/blog/black-friday-india-sale-spend-tracker/): Blog: Black Friday India Sale Spend Tracker.
 - [Cash Shagun Gifts No Sms](https://kharchlog.com/blog/cash-shagun-gifts-no-sms/): Blog: Cash Shagun Gifts No Sms.
 - [Catch Up After A Week Away From The Sheet](https://kharchlog.com/blog/catch-up-after-a-week-away-from-the-sheet/): Blog: Catch Up After A Week Away From The Sheet.
 - [Couple Shared Upi One Google Sheet](https://kharchlog.com/blog/couple-shared-upi-one-google-sheet/): Blog: Couple Shared Upi One Google Sheet.
 - [Credit Card Bill And Upi Do Not Double Count](https://kharchlog.com/blog/credit-card-bill-and-upi-do-not-double-count/): Blog: Credit Card Bill And Upi Do Not Double Count.
 - [Daily Expense Tracker Habits](https://kharchlog.com/blog/daily-expense-tracker-habits/): Blog: Daily Expense Tracker Habits.
+- [December Day One Salary Week Party Caps](https://kharchlog.com/blog/december-day-one-salary-week-party-caps/): Blog: December Day One Salary Week Party Caps.
+- [December Wedding Guest Gift Budget Sheet](https://kharchlog.com/blog/december-wedding-guest-gift-budget-sheet/): Blog: December Wedding Guest Gift Budget Sheet.
 - [Dhanteras Gold Silver Purchase Expense](https://kharchlog.com/blog/dhanteras-gold-silver-purchase-expense/): Blog: Dhanteras Gold Silver Purchase Expense.
 - [Diwali 2026 Budget Dhanteras To Bhai Dooj](https://kharchlog.com/blog/diwali-2026-budget-dhanteras-to-bhai-dooj/): Blog: Diwali 2026 Budget Dhanteras To Bhai Dooj.
 - [Diwali Amavasya Shopping Day Budget](https://kharchlog.com/blog/diwali-amavasya-shopping-day-budget/): Blog: Diwali Amavasya Shopping Day Budget.
@@ -62,6 +65,7 @@ Contact: support@easypeeze.com
 - [Expense Tracker Without Bank Login](https://kharchlog.com/blog/expense-tracker-without-bank-login/): Blog: Expense Tracker Without Bank Login.
 - [Festival Advance From Office In The Sheet](https://kharchlog.com/blog/festival-advance-from-office-in-the-sheet/): Blog: Festival Advance From Office In The Sheet.
 - [Festival Season Kharch Plan Expense Tracker](https://kharchlog.com/blog/festival-season-kharch-plan-expense-tracker/): Blog: Festival Season Kharch Plan Expense Tracker.
+- [Festive Card Bill Due After Diwali](https://kharchlog.com/blog/festive-card-bill-due-after-diwali/): Blog: Festive Card Bill Due After Diwali.
 - [Festive Credit Card Emi After Diwali](https://kharchlog.com/blog/festive-credit-card-emi-after-diwali/): Blog: Festive Credit Card Emi After Diwali.
 - [Festive Sale No Cost Emi Cashback Tracking](https://kharchlog.com/blog/festive-sale-no-cost-emi-cashback-tracking/): Blog: Festive Sale No Cost Emi Cashback Tracking.
 - [First Day Of Month Sheet Reset](https://kharchlog.com/blog/first-day-of-month-sheet-reset/): Blog: First Day Of Month Sheet Reset.
@@ -71,35 +75,47 @@ Contact: support@easypeeze.com
 - [Fuel Fastag Toll Commute Cost](https://kharchlog.com/blog/fuel-fastag-toll-commute-cost/): Blog: Fuel Fastag Toll Commute Cost.
 - [Google Sheets Vs Budget Apps](https://kharchlog.com/blog/google-sheets-vs-budget-apps/): Blog: Google Sheets Vs Budget Apps.
 - [Gpay Phonepe Vs Bank Sms Expense Ledger](https://kharchlog.com/blog/gpay-phonepe-vs-bank-sms-expense-ledger/): Blog: Gpay Phonepe Vs Bank Sms Expense Ledger.
+- [Guru Nanak Jayanti Day Spend Check](https://kharchlog.com/blog/guru-nanak-jayanti-day-spend-check/): Blog: Guru Nanak Jayanti Day Spend Check.
 - [Guru Nanak Jayanti Travel Langar Spend](https://kharchlog.com/blog/guru-nanak-jayanti-travel-langar-spend/): Blog: Guru Nanak Jayanti Travel Langar Spend.
+- [Health Insurance Premium Renewal In Sheet](https://kharchlog.com/blog/health-insurance-premium-renewal-in-sheet/): Blog: Health Insurance Premium Renewal In Sheet.
 - [How To Track Expenses Automatically With Sms](https://kharchlog.com/blog/how-to-track-expenses-automatically-with-sms/): Blog: How To Track Expenses Automatically With Sms.
 - [How To Track Your Spending Every Week](https://kharchlog.com/blog/how-to-track-your-spending-every-week/): Blog: How To Track Your Spending Every Week.
 - [Install Kharch Log Apk Android](https://kharchlog.com/blog/install-kharch-log-apk-android/): Blog: Install Kharch Log Apk Android.
 - [Kharch Log Now On Google Play](https://kharchlog.com/blog/kharch-log-now-on-google-play/): Blog: Kharch Log Now On Google Play.
 - [Kirana Cash Plus Upi Same Ledger](https://kharchlog.com/blog/kirana-cash-plus-upi-same-ledger/): Blog: Kirana Cash Plus Upi Same Ledger.
+- [Late November Mid Month Money Check](https://kharchlog.com/blog/late-november-mid-month-money-check/): Blog: Late November Mid Month Money Check.
 - [Lifetime Vs Subscription Expense Apps India](https://kharchlog.com/blog/lifetime-vs-subscription-expense-apps-india/): Blog: Lifetime Vs Subscription Expense Apps India.
 - [Mid Month Budget Alerts Catch Leaks](https://kharchlog.com/blog/mid-month-budget-alerts-catch-leaks/): Blog: Mid Month Budget Alerts Catch Leaks.
 - [Mid November Festive Sms Catch Up](https://kharchlog.com/blog/mid-november-festive-sms-catch-up/): Blog: Mid November Festive Sms Catch Up.
 - [Money Sent To Parents Each Month](https://kharchlog.com/blog/money-sent-to-parents-each-month/): Blog: Money Sent To Parents Each Month.
+- [November Close Export Or Live Sheet](https://kharchlog.com/blog/november-close-export-or-live-sheet/): Blog: November Close Export Or Live Sheet.
+- [November Final Sunday Sheet Audit](https://kharchlog.com/blog/november-final-sunday-sheet-audit/): Blog: November Final Sunday Sheet Audit.
 - [November Month End Festival Hangover](https://kharchlog.com/blog/november-month-end-festival-hangover/): Blog: November Month End Festival Hangover.
 - [November Salary Week Before Diwali Spike](https://kharchlog.com/blog/november-salary-week-before-diwali-spike/): Blog: November Salary Week Before Diwali Spike.
 - [Pharmacy And Lab Bills Upi](https://kharchlog.com/blog/pharmacy-and-lab-bills-upi/): Blog: Pharmacy And Lab Bills Upi.
 - [Post Diwali Returns Refunds Sheet](https://kharchlog.com/blog/post-diwali-returns-refunds-sheet/): Blog: Post Diwali Returns Refunds Sheet.
+- [Post Sale Weekend Sheet Review Returns](https://kharchlog.com/blog/post-sale-weekend-sheet-review-returns/): Blog: Post Sale Weekend Sheet Review Returns.
 - [Refunds And Reversals In The Expense Sheet](https://kharchlog.com/blog/refunds-and-reversals-in-the-expense-sheet/): Blog: Refunds And Reversals In The Expense Sheet.
 - [Rent Paid By Upi Month Record](https://kharchlog.com/blog/rent-paid-by-upi-month-record/): Blog: Rent Paid By Upi Month Record.
 - [Salary Cycle Emi Expense Tracker India](https://kharchlog.com/blog/salary-cycle-emi-expense-tracker-india/): Blog: Salary Cycle Emi Expense Tracker India.
 - [School Fee Term Payments In The Sheet](https://kharchlog.com/blog/school-fee-term-payments-in-the-sheet/): Blog: School Fee Term Payments In The Sheet.
 - [School Winter Trip Money In Sheet](https://kharchlog.com/blog/school-winter-trip-money-in-sheet/): Blog: School Winter Trip Money In Sheet.
 - [Sip And Rd Are Not The Same As Spending](https://kharchlog.com/blog/sip-and-rd-are-not-the-same-as-spending/): Blog: Sip And Rd Are Not The Same As Spending.
+- [Society Maintenance December Rent Spike](https://kharchlog.com/blog/society-maintenance-december-rent-spike/): Blog: Society Maintenance December Rent Spike.
 - [Subscription Audit Expense Tracker India](https://kharchlog.com/blog/subscription-audit-expense-tracker-india/): Blog: Subscription Audit Expense Tracker India.
 - [Track Cash Expenses India No Sms](https://kharchlog.com/blog/track-cash-expenses-india-no-sms/): Blog: Track Cash Expenses India No Sms.
 - [Train Flight And Hotel Upi Trip Cost](https://kharchlog.com/blog/train-flight-and-hotel-upi-trip-cost/): Blog: Train Flight And Hotel Upi Trip Cost.
 - [Two Phone Personal Office Expense Tracker](https://kharchlog.com/blog/two-phone-personal-office-expense-tracker/): Blog: Two Phone Personal Office Expense Tracker.
 - [Upi Expense Tracker Stop Losing Small Payments](https://kharchlog.com/blog/upi-expense-tracker-stop-losing-small-payments/): Blog: Upi Expense Tracker Stop Losing Small Payments.
+- [Upi November 2026 Daily Record Expense Tracker](https://kharchlog.com/blog/upi-november-2026-daily-record-expense-tracker/): Blog: Upi November 2026 Daily Record Expense Tracker.
 - [Wedding Season Shagun Gifts And Travel](https://kharchlog.com/blog/wedding-season-shagun-gifts-and-travel/): Blog: Wedding Season Shagun Gifts And Travel.
+- [Weekend Cash Market Vs Upi Habit](https://kharchlog.com/blog/weekend-cash-market-vs-upi-habit/): Blog: Weekend Cash Market Vs Upi Habit.
 - [Weekend Food Delivery Leak](https://kharchlog.com/blog/weekend-food-delivery-leak/): Blog: Weekend Food Delivery Leak.
 - [Weekly Spending Review 20 Minutes](https://kharchlog.com/blog/weekly-spending-review-20-minutes/): Blog: Weekly Spending Review 20 Minutes.
 - [Winter Clothes Heater Purchase Track](https://kharchlog.com/blog/winter-clothes-heater-purchase-track/): Blog: Winter Clothes Heater Purchase Track.
+- [Winter Vacation Booking Deposits Tracker](https://kharchlog.com/blog/winter-vacation-booking-deposits-tracker/): Blog: Winter Vacation Booking Deposits Tracker.
+- [Year End Bonus Expense Tracker Plan](https://kharchlog.com/blog/year-end-bonus-expense-tracker-plan/): Blog: Year End Bonus Expense Tracker Plan.
+- [Year End Emi Subscription Audit Expense Tracker](https://kharchlog.com/blog/year-end-emi-subscription-audit-expense-tracker/): Blog: Year End Emi Subscription Audit Expense Tracker.
 
 ## Glossary
 
@@ -146,27 +162,26 @@ Contact: support@easypeeze.com
 - [Voice Expense Entry](https://kharchlog.com/glossary/voice-expense-entry/): Glossary: what “Voice Expense Entry” means and how it relates to the product.
 - [Weekly Expense Tracker](https://kharchlog.com/glossary/weekly-expense-tracker/): Glossary: what “Weekly Expense Tracker” means and how it relates to the product.
 
-## FAQ Topics
-
-- [Private expense tracker with no cloud sync](https://kharchlog.com/faq/private-expense-tracker-no-cloud-sync/): How Kharch Log keeps your financial ledger off third-party cloud servers and inside your own Google Sheet.
-- [UPI and bank SMS auto-capture for GPay, PhonePe and Paytm](https://kharchlog.com/faq/upi-sms-auto-capture-gpay-phonepe-paytm/): How Kharch Log automatically reads bank and UPI debit SMS on Android without manual typing.
-- [Google Sheets sync, Drive ownership and Excel export](https://kharchlog.com/faq/google-sheets-sync-drive-ownership/): How Kharch Log creates and syncs your personal spreadsheet in Google Drive and works like a live Excel tracker.
-- [No bank login required vs Account Aggregator apps](https://kharchlog.com/faq/no-bank-login-vs-account-aggregator/): Why Kharch Log never asks for net banking passwords, bank linking, or Account Aggregator consent.
-- [Kharch Log vs Axio, Walnut, Money Manager and Fold](https://kharchlog.com/faq/kharch-log-vs-walnut-axio-money-manager/): Straight comparison of Kharch Log against popular Android expense trackers in India.
-- [Pricing, free tier and INR 149 one-time lifetime unlock](https://kharchlog.com/faq/pricing-lifetime-149-free-tier/): Everything about trying Kharch Log free, upgrading to INR 149 lifetime, payment options, and refunds.
-- [Daily kharch, cash expenses, voice entry and Hindi use](https://kharchlog.com/faq/daily-kharch-cash-voice-entry/): How to track daily kharcha, kirana cash spends, and quick voice entries in seconds.
-- [Needs Review inbox, refunds, reversals and double-counting](https://kharchlog.com/faq/review-inbox-duplicates-refunds/): How Kharch Log prevents messy ledgers by letting you confirm drafts, handle UPI refunds, and avoid duplicate entries.
-- [Credits tracker, money lent, flatmates and family splits](https://kharchlog.com/faq/credits-money-lent-splits-family/): Track money you gave to friends, colleagues, or relatives with partial repayments, bills, and due-date reminders.
-- [Credit card bills, no-cost EMI, cashback and budgets](https://kharchlog.com/faq/credit-card-emi-subscriptions-budgets/): Track credit card spends, festive no-cost EMIs, recurring OTT subscriptions, and monthly budget limits cleanly.
-- [Monthly reports, categories, insights and carry-forward](https://kharchlog.com/faq/reports-categories-carry-forward/): Understand weekly, monthly, and yearly reports, custom categories, and carry-forward balances in Kharch Log.
-- [Sharing Pay-To invoices, PDF and image summaries](https://kharchlog.com/faq/share-invoice-pdf-summary/): Generate clean image, PDF, or text spending summaries and payment bills straight from Kharch Log.
-- [10 app languages including Hindi, Telugu, Urdu and English](https://kharchlog.com/faq/languages-hindi-telugu-urdu-global/): How to switch Kharch Log between English, Hindi, Telugu, Urdu, and 6 international languages.
-- [Google Play install, SMS permission and data safety](https://kharchlog.com/faq/google-play-install-permissions-safety/): Where to download Kharch Log safely, why it asks for SMS and Google Drive scopes, and how to stay safe.
-- [iPhone access, switching phones, backup and deleting data](https://kharchlog.com/faq/iphone-two-phones-backup-restore/): Using Kharch Log across a new Android phone, viewing your sheet on iPhone, and deleting your account cleanly.
-- [Diwali kharch, wedding shagun, travel and household budgets](https://kharchlog.com/faq/festive-diwali-wedding-travel-kharch/): Real-world Indian scenarios: Diwali shopping spikes, cash shagun envelopes, family trips, and post-festival resets.
 ## Optional
 
 - [Contact](https://kharchlog.com/contact/): Support email and contact for Kharch Log / Eazy Peeze Apps.
+- [Faq/Credit Card Emi Subscriptions Budgets](https://kharchlog.com/faq/credit-card-emi-subscriptions-budgets/): Credit Card Emi Subscriptions Budgets.
+- [Faq/Credits Money Lent Splits Family](https://kharchlog.com/faq/credits-money-lent-splits-family/): Credits Money Lent Splits Family.
+- [Faq/Daily Kharch Cash Voice Entry](https://kharchlog.com/faq/daily-kharch-cash-voice-entry/): Daily Kharch Cash Voice Entry.
+- [Faq/Festive Diwali Wedding Travel Kharch](https://kharchlog.com/faq/festive-diwali-wedding-travel-kharch/): Festive Diwali Wedding Travel Kharch.
+- [Faq/Google Play Install Permissions Safety](https://kharchlog.com/faq/google-play-install-permissions-safety/): Google Play Install Permissions Safety.
+- [Faq/Google Sheets Sync Drive Ownership](https://kharchlog.com/faq/google-sheets-sync-drive-ownership/): Google Sheets Sync Drive Ownership.
+- [Faq/Iphone Two Phones Backup Restore](https://kharchlog.com/faq/iphone-two-phones-backup-restore/): Iphone Two Phones Backup Restore.
+- [Faq/Kharch Log Vs Walnut Axio Money Manager](https://kharchlog.com/faq/kharch-log-vs-walnut-axio-money-manager/): Kharch Log Vs Walnut Axio Money Manager.
+- [Faq/Languages Hindi Telugu Urdu Global](https://kharchlog.com/faq/languages-hindi-telugu-urdu-global/): Languages Hindi Telugu Urdu Global.
+- [Faq/No Bank Login Vs Account Aggregator](https://kharchlog.com/faq/no-bank-login-vs-account-aggregator/): No Bank Login Vs Account Aggregator.
+- [Faq/Pricing Lifetime 149 Free Tier](https://kharchlog.com/faq/pricing-lifetime-149-free-tier/): Pricing Lifetime 149 Free Tier.
+- [Faq/Private Expense Tracker No Cloud Sync](https://kharchlog.com/faq/private-expense-tracker-no-cloud-sync/): Private Expense Tracker No Cloud Sync.
+- [Faq/Reports Categories Carry Forward](https://kharchlog.com/faq/reports-categories-carry-forward/): Reports Categories Carry Forward.
+- [Faq/Review Inbox Duplicates Refunds](https://kharchlog.com/faq/review-inbox-duplicates-refunds/): Review Inbox Duplicates Refunds.
+- [Faq/Share Invoice Pdf Summary](https://kharchlog.com/faq/share-invoice-pdf-summary/): Share Invoice Pdf Summary.
+- [Faq/Upi Sms Auto Capture Gpay Phonepe Paytm](https://kharchlog.com/faq/upi-sms-auto-capture-gpay-phonepe-paytm/): Upi Sms Auto Capture Gpay Phonepe Paytm.
+- [Faq/Year End Emi Subscription Audit](https://kharchlog.com/faq/year-end-emi-subscription-audit/): Year End Emi Subscription Audit.
 - [Refund](https://kharchlog.com/refund/): Refund.
 - [robots.txt](https://kharchlog.com/robots.txt): Crawl rules and sitemap pointer.
 - [llms-full.txt](https://kharchlog.com/llms-full.txt): Compact product corpus for AI agents.
