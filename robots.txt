@@ -2,6 +2,9 @@ User-agent: *
 Allow: /
 Disallow: /pay/
 Disallow: /credit
+Allow: /lost/lost.js
+Allow: /lost/lost.css
+Allow: /lost/models/
 Disallow: /lost/
 Disallow: /index.html
 Disallow: /*/index.html
@@ -10,6 +13,9 @@ User-agent: Bingbot
 Allow: /
 Disallow: /pay/
 Disallow: /credit
+Allow: /lost/lost.js
+Allow: /lost/lost.css
+Allow: /lost/models/
 Disallow: /lost/
 Disallow: /index.html
 Disallow: /*/index.html
@@ -18,6 +24,9 @@ User-agent: Googlebot
 Allow: /
 Disallow: /pay/
 Disallow: /credit
+Allow: /lost/lost.js
+Allow: /lost/lost.css
+Allow: /lost/models/
 Disallow: /lost/
 Disallow: /index.html
 Disallow: /*/index.html
@@ -26,6 +35,9 @@ User-agent: GPTBot
 Allow: /
 Disallow: /pay/
 Disallow: /credit
+Allow: /lost/lost.js
+Allow: /lost/lost.css
+Allow: /lost/models/
 Disallow: /lost/
 Disallow: /index.html
 Disallow: /*/index.html
@@ -34,6 +46,9 @@ User-agent: OAI-SearchBot
 Allow: /
 Disallow: /pay/
 Disallow: /credit
+Allow: /lost/lost.js
+Allow: /lost/lost.css
+Allow: /lost/models/
 Disallow: /lost/
 Disallow: /index.html
 Disallow: /*/index.html
@@ -42,6 +57,9 @@ User-agent: ChatGPT-User
 Allow: /
 Disallow: /pay/
 Disallow: /credit
+Allow: /lost/lost.js
+Allow: /lost/lost.css
+Allow: /lost/models/
 Disallow: /lost/
 Disallow: /index.html
 Disallow: /*/index.html
@@ -50,6 +68,9 @@ User-agent: ClaudeBot
 Allow: /
 Disallow: /pay/
 Disallow: /credit
+Allow: /lost/lost.js
+Allow: /lost/lost.css
+Allow: /lost/models/
 Disallow: /lost/
 Disallow: /index.html
 Disallow: /*/index.html
@@ -58,6 +79,9 @@ User-agent: Claude-SearchBot
 Allow: /
 Disallow: /pay/
 Disallow: /credit
+Allow: /lost/lost.js
+Allow: /lost/lost.css
+Allow: /lost/models/
 Disallow: /lost/
 Disallow: /index.html
 Disallow: /*/index.html
@@ -66,6 +90,9 @@ User-agent: PerplexityBot
 Allow: /
 Disallow: /pay/
 Disallow: /credit
+Allow: /lost/lost.js
+Allow: /lost/lost.css
+Allow: /lost/models/
 Disallow: /lost/
 Disallow: /index.html
 Disallow: /*/index.html
@@ -74,6 +101,9 @@ User-agent: Google-Extended
 Allow: /
 Disallow: /pay/
 Disallow: /credit
+Allow: /lost/lost.js
+Allow: /lost/lost.css
+Allow: /lost/models/
 Disallow: /lost/
 Disallow: /index.html
 Disallow: /*/index.html
@@ -82,6 +112,9 @@ User-agent: Applebot-Extended
 Allow: /
 Disallow: /pay/
 Disallow: /credit
+Allow: /lost/lost.js
+Allow: /lost/lost.css
+Allow: /lost/models/
 Disallow: /lost/
 Disallow: /index.html
 Disallow: /*/index.html

@@ -1,8 +1,8 @@
 # Kharch Log
 
-> Kharch Log is an Android expense tracker by Eazy Peeze Apps. It captures bank/UPI SMS, lets you confirm drafts, and stores expenses in your own Google Sheet. INR 149/year. Your data stays in your Google account - not on our servers as the source of truth.
+> Kharch Log is an Android expense tracker by Easy Peeze Apps. It captures bank/UPI SMS, lets you confirm drafts, and stores expenses in your own Google Sheet. INR 149/year. Your data stays in your Google account - not on our servers as the source of truth.
 
-Last updated: 2026-12-04
+Last updated: 2026-12-12
 Canonical site: https://kharchlog.com/
 Sitemap: https://kharchlog.com/sitemap.xml
 Full corpus: https://kharchlog.com/llms-full.txt
@@ -11,7 +11,7 @@ Contact: support@easypeeze.com
 ## Key facts
 
 - Product: Kharch Log (Android)
-- Publisher: Eazy Peeze Apps (easypeeze.com)
+- Publisher: Easy Peeze Apps (easypeeze.com)
 - Price: INR 149/year
 - Data: Google Sheets + Drive file scope; SMS on-device draft -> your sheet
 - Support: support@easypeeze.com
@@ -20,7 +20,7 @@ Contact: support@easypeeze.com
 ## Product
 
 - [Home](https://kharchlog.com/): Android expense tracker that logs UPI/bank SMS into your Google Sheet. INR 149/year.
-- [About](https://kharchlog.com/about/): About Kharch Log and Eazy Peeze Apps - privacy-first, your data stays yours.
+- [About](https://kharchlog.com/about/): About Kharch Log and Easy Peeze Apps - privacy-first, your data stays yours.
 - [Blog index](https://kharchlog.com/blog/): Guides on SMS expense tracking, UPI habits, and Sheets vs budget apps.
 - [FAQ](https://kharchlog.com/faq/): Common questions about permissions, Google Sign-In, Sheets, and yearly access.
 - [All features](https://kharchlog.com/features/): SMS auto-capture, voice entry, Sheets sync, reports, and share invoice.
@@ -45,7 +45,7 @@ Contact: support@easypeeze.com
 - [Annual Insurance Premium Month](https://kharchlog.com/blog/annual-insurance-premium-month/): Blog: Annual Insurance Premium Month.
 - [Atm Withdrawal And The Cash That Vanishes](https://kharchlog.com/blog/atm-withdrawal-and-the-cash-that-vanishes/): Blog: Atm Withdrawal And The Cash That Vanishes.
 - [Bali Pratipada Family Lunch Spends](https://kharchlog.com/blog/bali-pratipada-family-lunch-spends/): Blog: Bali Pratipada Family Lunch Spends.
-- [Best Free Expense Tracker App Android](https://kharchlog.com/blog/best-free-expense-tracker-app-android/): Blog: Best Free Expense Tracker App Android.
+- [How to Choose an Expense Tracker App for Android](https://kharchlog.com/blog/best-free-expense-tracker-app-android/): How to Choose an Expense Tracker App for Android.
 - [Black Friday India Sale Spend Tracker](https://kharchlog.com/blog/black-friday-india-sale-spend-tracker/): Blog: Black Friday India Sale Spend Tracker.
 - [Cash Shagun Gifts No Sms](https://kharchlog.com/blog/cash-shagun-gifts-no-sms/): Blog: Cash Shagun Gifts No Sms.
 - [Catch Up After A Week Away From The Sheet](https://kharchlog.com/blog/catch-up-after-a-week-away-from-the-sheet/): Blog: Catch Up After A Week Away From The Sheet.
@@ -134,7 +134,7 @@ Contact: support@easypeeze.com
 - [Expense Tracker](https://kharchlog.com/glossary/expense-tracker/): Glossary: what “Expense Tracker” means and how it relates to the product.
 - [Family Expense Tracker](https://kharchlog.com/glossary/family-expense-tracker/): Glossary: what “Family Expense Tracker” means and how it relates to the product.
 - [Form 16 Not Needed](https://kharchlog.com/glossary/form-16-not-needed/): Glossary: what “Form 16 Not Needed” means and how it relates to the product.
-- [Free Expense Tracker](https://kharchlog.com/glossary/free-expense-tracker/): Glossary: what “Free Expense Tracker” means and how it relates to the product.
+- [UPI Expense Tracker](https://kharchlog.com/glossary/free-expense-tracker/): Glossary: UPI expense tracker - India UPI spends in your own ledger.
 - [Google Drive File Scope](https://kharchlog.com/glossary/google-drive-file-scope/): Glossary: what “Google Drive File Scope” means and how it relates to the product.
 - [Google Sheets Expense Tracker](https://kharchlog.com/glossary/google-sheets-expense-tracker/): Glossary: what “Google Sheets Expense Tracker” means and how it relates to the product.
 - [Hisab Kitab](https://kharchlog.com/glossary/hisab-kitab/): Glossary: what “Hisab Kitab” means and how it relates to the product.
@@ -142,7 +142,7 @@ Contact: support@easypeeze.com
 - [Income Expense Tracker](https://kharchlog.com/glossary/income-expense-tracker/): Glossary: what “Income Expense Tracker” means and how it relates to the product.
 - [Invoice Pdf](https://kharchlog.com/glossary/invoice-pdf/): Glossary: what “Invoice Pdf” means and how it relates to the product.
 - [Kharch](https://kharchlog.com/glossary/kharch/): Glossary: what “Kharch” means and how it relates to the product.
-- [Lifetime Access](https://kharchlog.com/glossary/lifetime-access/): Glossary: what “Lifetime Access” means and how it relates to the product.
+- [Yearly Access](https://kharchlog.com/glossary/lifetime-access/): Glossary: yearly access - Kharch Log is INR 149/year.
 - [Monthly Expense Tracker](https://kharchlog.com/glossary/monthly-expense-tracker/): Glossary: what “Monthly Expense Tracker” means and how it relates to the product.
 - [Needs Review Inbox](https://kharchlog.com/glossary/needs-review-inbox/): Glossary: what “Needs Review Inbox” means and how it relates to the product.
 - [No Bank Login Expense Tracker](https://kharchlog.com/glossary/no-bank-login-expense-tracker/): Glossary: what “No Bank Login Expense Tracker” means and how it relates to the product.
@@ -164,7 +164,7 @@ Contact: support@easypeeze.com
 
 ## Optional
 
-- [Contact](https://kharchlog.com/contact/): Support email and contact for Kharch Log / Eazy Peeze Apps.
+- [Contact](https://kharchlog.com/contact/): Support email and contact for Kharch Log / Easy Peeze Apps.
 - [Faq/Credit Card Emi Subscriptions Budgets](https://kharchlog.com/faq/credit-card-emi-subscriptions-budgets/): Credit Card Emi Subscriptions Budgets.
 - [Faq/Credits Money Lent Splits Family](https://kharchlog.com/faq/credits-money-lent-splits-family/): Credits Money Lent Splits Family.
 - [Faq/Daily Kharch Cash Voice Entry](https://kharchlog.com/faq/daily-kharch-cash-voice-entry/): Daily Kharch Cash Voice Entry.
