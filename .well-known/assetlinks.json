@@ -1,11 +1,17 @@
 [
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
     "target": {
       "namespace": "android_app",
       "package_name": "com.kharchlog.app",
       "sha256_cert_fingerprints": [
-        "DA:DE:14:F4:C2:68:AD:F6:A9:1F:E2:5A:70:6C:A0:A1:01:5F:51:D5:0E:EF:6B:6A:0F:46:7D:FD:CF:57:8D:17"
+        "DA:DE:14:F4:C2:68:AD:F6:A9:1F:E2:5A:70:6C:A0:A1:01:5F:51:D5:0E:EF:6B:6A:0F:46:7D:FD:CF:57:8D:17",
+        "C7:F8:14:D6:89:06:ED:15:54:13:3D:73:78:D3:B3:5F:C8:C1:57:A3:FC:B9:67:B1:3B:89:80:B8:B8:64:96:A2",
+        "58:88:98:2D:33:1C:8A:9C:CC:68:8F:2B:61:AF:C0:95:32:4C:17:57:CD:67:45:86:54:D8:38:FC:85:47:E6:C1",
+        "22:0C:72:61:D5:AB:7E:65:C7:61:6C:EF:DA:B9:41:8B:0D:9C:15:1F:8C:D4:DB:F5:A5:ED:1D:CD:3B:24:C5:F3"
       ]
     }
   }
