@@ -183,9 +183,9 @@ module.exports = {
 
   pages: {
     '/': {
-      title: 'Kharch Log - UPI Expense Tracker for Android India',
+      title: 'Kharch Log: Daily Kharch, UPI and Cash Expense Tracker',
       description:
-        'UPI expense tracker for Android in India. Bank SMS auto-capture, no bank login, daily kharch in your Google Sheet. ₹149/year - not Form 16 / tax software.',
+        'Kharch means daily spending in Hindi. Track daily kharch, cash and UPI expenses in your Google Sheet with Kharch Log, 100% ad-free.',
       changefreq: 'weekly',
       priority: 1.0,
       schemaType: 'WebSite',
